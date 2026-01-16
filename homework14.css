@@ -1,0 +1,105 @@
+body,html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100%;
+    background-color: black;
+   
+    background-image:url("images/stars.png") ;
+    
+}
+
+
+.sun{
+    position:absolute ;
+    height: 150px;
+    background-color: rgb(221, 221, 13);
+    width: 150px;
+    border-radius: 80px;
+      transform: translate(-50%,-50%); 
+      top: 50%;
+      left: 50%;
+         box-shadow: 0 0 40px 5px rgba(229, 255, 0,0.8);
+}
+body:hover .sun {
+    animation: pulse 6s infinite alternate;
+}
+
+@keyframes pulse{
+    0%{
+    
+         box-shadow: 0 0 40px 5px rgba(229, 255, 0,0.8);
+    }
+
+    50%{
+        box-shadow: 0 0 100px 10px rgba(229, 255, 0,1);
+    }
+    100%{
+
+     box-shadow: 0 0 40px 5px rgba(229, 255, 0,0.8);}
+}
+/* ================================== */
+
+.earth-orbit{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+height: 0;
+transform-origin: 0 0;
+   animation: trans 10s linear infinite;  
+
+} 
+.earth {
+    top: -40px;
+    left: 220px;
+    position: absolute;
+    width: 80px;
+    height: 80px;
+
+}
+
+
+
+@keyframes trans{
+    0%{
+           
+   transform: rotate(0deg)
+ 
+   
+    }
+       
+      100%{
+    transform: rotate(360deg) 
+    
+    
+    }
+}
+/* ============================== */
+ .moon-orbit{
+    position: absolute;
+     height: 0;
+    width: 0; 
+    top: 0px;
+    left: 270PX;
+ transform-origin: 0 0; 
+ animation: moon-rotate 8s linear infinite;
+  
+} 
+
+.moon{  
+      top: -10px;
+    left: 60px;
+    position: absolute;
+    width: 20PX;
+    height: 20px;
+    border-radius: 50%;
+  background-color: rgb(184, 184, 197);
+}
+
+
+@keyframes moon-rotate{
+    0% { transform: rotate(0deg); }
+    
+    100%  { transform: rotate(360deg); }
+}
